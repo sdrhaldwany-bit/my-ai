@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b10"><meta name="description" content="ملفات VIP وSONIC وDON — عالم الأمن السيبراني والابتكار الرقمي.">
+<title>BLACKVAULT // VIP • SONIC • DON</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080b10;--panel:#0d131b;--panel2:#111a24;--line:#1c2b38;--text:#edf5f7;--muted:#8b9ba8;--green:#7dffb3;--cyan:#67e8f9;--red:#ff657a;--gold:#ffd166;--mono:'IBM Plex Mono',monospace;--font:'Cairo',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 8%,#0d3028 0,transparent 35%),radial-gradient(ellipse at 88% 25%,#102a3c 0,transparent 32%),linear-gradient(#ffffff05 1px,transparent 1px),linear-gradient(90deg,#ffffff05 1px,transparent 1px);background-size:auto,auto,44px 44px,44px 44px}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.mono{font-family:var(--mono);direction:ltr;unicode-bidi:embed}
+.topline{height:3px;background:linear-gradient(90deg,var(--green),var(--cyan),var(--red));box-shadow:0 0 18px #7dffb355}
+header{position:sticky;top:0;z-index:20;background:#080b10dc;backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font:700 17px var(--mono);letter-spacing:1px;color:var(--green)}.brand span{color:var(--text)}
+.navlinks{display:flex;gap:22px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--green)}
+.live{font:500 11px var(--mono);color:var(--green);border:1px solid #7dffb344;border-radius:99px;padding:7px 11px}.live i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-left:7px;box-shadow:0 0 10px var(--green)}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.hero{padding:92px 0 62px;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+.eyebrow{font:500 11px var(--mono);letter-spacing:2px;color:var(--green);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:30px;height:1px;background:var(--green)}
+h1{font-size:clamp(42px,6vw,76px);line-height:1.13;margin:20px 0 18px;font-weight:900;letter-spacing:-1.5px}h1 .stroke{color:transparent;-webkit-text-stroke:1px var(--green)}.lead{max-width:610px;color:#a7b5c0;line-height:2;font-size:15px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 19px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-weight:700;font-size:13px;transition:.2s}.btn.primary{background:var(--green);color:#06110b;border-color:var(--green)}.btn:hover{transform:translateY(-3px);border-color:var(--green);box-shadow:0 8px 28px #7dffb31c}
+.terminal{border:1px solid #29433d;border-radius:13px;background:#080e12;overflow:hidden;box-shadow:0 25px 80px #0009,0 0 45px #7dffb30c}
+.termhead{display:flex;justify-content:space-between;align-items:center;padding:13px 16px;border-bottom:1px solid #1a2d2a;background:#0d1718;color:#91a99f;font:11px var(--mono)}.dots{display:flex;gap:6px}.dots b{width:7px;height:7px;border-radius:50%;background:#334b46}.termcontent{padding:22px 20px;font:12px/2 var(--mono);color:#9bb5a8;direction:ltr;text-align:left;min-height:210px}.termcontent .g{color:var(--green)}.termcontent .c{color:var(--cyan)}.termcontent .dim{color:#546b65}.cursor{display:inline-block;width:7px;height:14px;background:var(--green);vertical-align:middle;animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0 72px}.metric{border:1px solid var(--line);background:#0b1118c9;padding:17px;border-radius:9px}.metric strong{display:block;font:700 24px var(--mono);color:var(--green)}.metric span{font-size:11px;color:var(--muted)}
+.section{padding:28px 0 76px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.kicker{font:11px var(--mono);color:var(--green);letter-spacing:1.5px}.section h2{font-size:30px;margin:7px 0 0}.section-head p{font-size:12px;color:var(--muted);max-width:440px;line-height:1.9}
+.profiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.profile{position:relative;overflow:hidden;text-align:right;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#111a23,#0b1118);padding:22px;transition:.25s;cursor:pointer}.profile:hover{transform:translateY(-6px);border-color:#527b70;box-shadow:0 18px 45px #0007}.profile:after{content:"";position:absolute;width:180px;height:180px;border-radius:50%;left:-90px;top:-100px;background:var(--accent);filter:blur(90px);opacity:.13}
+.profile[data-id="vip"]{--accent:var(--green)}.profile[data-id="sonic"]{--accent:var(--cyan)}.profile[data-id="don"]{--accent:var(--red)}
+.p-top{display:flex;justify-content:space-between;align-items:center}.avatar{width:52px;height:52px;display:grid;place-items:center;border-radius:12px;border:1px solid color-mix(in srgb,var(--accent),transparent 55%);background:color-mix(in srgb,var(--accent),transparent 91%);font:700 21px var(--mono);color:var(--accent)}.rank{font:10px var(--mono);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent),transparent 65%);padding:6px 8px;border-radius:5px}
+.profile h3{font:700 28px var(--mono);margin:20px 0 3px;letter-spacing:1px}.role{color:var(--accent);font-size:11px;font-weight:700}.profile p{font-size:12px;line-height:1.9;color:var(--muted);min-height:47px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0}.tag{font:10px var(--mono);padding:5px 8px;background:#ffffff08;border:1px solid var(--line);color:#b9c7d0;border-radius:4px}.profile-foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:15px;margin-top:18px;color:var(--muted);font-size:11px}.profile-foot b{color:var(--accent);font:600 11px var(--mono)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.filter{border:1px solid var(--line);background:#0d141c;color:var(--muted);padding:8px 13px;border-radius:6px;font-size:11px}.filter.active,.filter:hover{color:var(--green);border-color:#47765f;background:#102019}
+.achievement-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.achievement{display:flex;gap:14px;align-items:flex-start;padding:17px;border:1px solid var(--line);border-radius:9px;background:#0c131b}.ach-icon{flex:0 0 38px;height:38px;display:grid;place-items:center;border:1px solid #345246;border-radius:8px;color:var(--green);font:16px var(--mono)}.achievement h4{font-size:13px;margin:0 0 5px}.achievement p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}.achievement small{display:block;margin-top:8px;color:#668078;font:10px var(--mono)}
+.disclaimer{margin:10px 0 70px;border:1px solid #5a4930;background:#17140e;color:#d5c29a;padding:15px 17px;border-radius:8px;font-size:11px;line-height:1.9}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#71818d;font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{font:600 12px var(--mono);color:var(--green)}
+.modal{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:#020508d9;backdrop-filter:blur(10px);padding:18px}.modal.open{display:grid}.modal-card{width:min(680px,100%);max-height:85vh;overflow:auto;background:#0c141c;border:1px solid #345246;border-radius:13px;padding:25px;box-shadow:0 25px 90px #000}.modal-top{display:flex;justify-content:space-between;align-items:center}.close{background:#18232b;color:#c5d0d7;border:1px solid var(--line);width:35px;height:35px;border-radius:7px}.modal h3{font:700 30px var(--mono);margin:17px 0 3px}.modal .role{display:block;margin-bottom:17px}.modal ul{padding-right:19px;color:#aab9c3;font-size:13px;line-height:2.2}.modal li::marker{color:var(--green)}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:65px}.terminal{max-width:600px}.profiles{grid-template-columns:1fr}.profile p{min-height:0}.metrics{margin-bottom:45px}}
+@media(max-width:600px){.nav{padding:13px 15px}.navlinks{display:none}.wrap{padding:0 15px}.hero{padding:52px 0 35px;gap:25px}h1{font-size:44px}.lead{font-size:13px}.metrics{gap:7px}.metric{padding:12px 9px}.metric strong{font-size:19px}.metric span{font-size:9px}.section-head{display:block}.section h2{font-size:25px}.section-head p{margin-bottom:0}.achievement-list{grid-template-columns:1fr}.termcontent{font-size:10px;padding:16px}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><nav class="nav"><a class="brand" href="#home">BLACKVAULT<span>_//</span></a><div class="navlinks"><a href="#profiles">الملفات</a><a href="#records">الإنجازات</a><a href="#about">عن المشروع</a></div><div class="live"><i></i> SYSTEM ONLINE</div></nav></header>
+<main id="home" class="wrap">
+<section class="hero">
+<div><div class="eyebrow">DIGITAL OPERATIVES // ARCHIVE 001</div><h1>ثلاثة أسماء.<br><span class="stroke">عقلية واحدة.</span></h1><p class="lead">ملفات تعريفية لعالم الأمن السيبراني والابتكار الرقمي. استكشف الشخصيات، اختصاصاتها، وسجلاتها المصممة بأسلوب أرشيف استخباراتي مستقبلي.</p><div class="hero-actions"><a class="btn primary" href="#profiles">استكشف الملفات ↙</a><a class="btn" href="#records">عرض سجل الإنجازات</a></div></div>
+<div class="terminal"><div class="termhead"><span>BLACKVAULT / SECURE SHELL</span><div class="dots"><b></b><b></b><b></b></div><span>ENCRYPTED</span></div><div class="termcontent"><div class="dim">[ INITIALIZING ARCHIVE ]</div><div><span class="g">root@blackvault</span>:~$ load_profiles --all</div><div class="g">[OK] VIP profile loaded</div><div class="c">[OK] SONIC profile loaded</div><div style="color:#ff8794">[OK] DON profile loaded</div><div class="dim">--------------------------------</div><div>SECURITY STATUS: <span class="g">NOMINAL</span></div><div>ARCHIVE ACCESS: <span class="c">AUTHORIZED</span></div><div>RECORDS: 03 OPERATIVES / 12 FILES</div><div style="margin-top:10px"><span class="g">root@blackvault</span>:~$ <span class="cursor"></span></div></div></div>
+</section>
+<div class="metrics"><div class="metric"><strong>03</strong><span>ملفات الشخصيات</span></div><div class="metric"><strong>12+</strong><span>سجلات وإنجازات خيالية</span></div><div class="metric"><strong>100%</strong><span>واجهة متجاوبة</span></div></div>
+<section class="section" id="profiles"><div class="section-head"><div><div class="kicker">01 / OPERATIVE DATABASE</div><h2>اختر ملف الشخصية</h2></div><p>اضغط على أي ملف لفتح التفاصيل الكاملة، الاختصاصات، وسجل الإنجازات.</p></div>
+<div class="profiles">
+<button class="profile" data-id="vip" onclick="openProfile('vip')"><div class="p-top"><div class="avatar">V</div><span class="rank">LEVEL 09 / ELITE</span></div><h3>VIP</h3><div class="role">SECURITY ARCHITECT</div><p>خبير تصميم الأنظمة الدفاعية وتحليل البنية الرقمية واكتشاف نقاط الضعف ضمن بيئات اختبار مصرح بها.</p><div class="tags"><span class="tag">THREAT INTEL</span><span class="tag">BLUE TEAM</span><span class="tag">OSINT</span></div><div class="profile-foot"><span>فتح الملف</span><b>ACCESS →</b></div></button>
+<button class="profile" data-id="sonic" onclick="openProfile('sonic')"><div class="p-top"><div class="avatar">S</div><span class="rank">LEVEL 08 / GHOST</span></div><h3>SONIC</h3><div class="role">NETWORK SPECIALIST</div><p>متخصص الشبكات والرصد الرقمي وتحليل حركة البيانات وبناء مختبرات محاكاة آمنة.</p><div class="tags"><span class="tag">NETWORKS</span><span class="tag">PACKET LAB</span><span class="tag">AUTOMATION</span></div><div class="profile-foot"><span>فتح الملف</span><b>ACCESS →</b></div></button>
+<button class="profile" data-id="don" onclick="openProfile('don')"><div class="p-top"><div class="avatar">D</div><span class="rank">LEVEL 10 / OVERLORD</span></div><h3>DON</h3><div class="role">RED TEAM STRATEGIST</div><p>استراتيجي محاكاة الهجمات، تقييم المخاطر، وتنسيق اختبارات الاختراق الأخلاقية.</p><div class="tags"><span class="tag">RED TEAM</span><span class="tag">APPSEC</span><span class="tag">PURPLE TEAM</span></div><div class="profile-foot"><span>فتح الملف</span><b>ACCESS →</b></div></button>
+</div></section>
+<section class="section" id="records"><div class="section-head"><div><div class="kicker">02 / ACHIEVEMENT LOG</div><h2>سجل الإنجازات</h2></div><p>سجلات قصصية مصممة للهوية البصرية للمشروع، وليست شهادات أو عمليات حقيقية موثقة.</p></div>
+<div class="filters"><button class="filter active" onclick="filterAchievements('all',this)">الكل</button><button class="filter" onclick="filterAchievements('vip',this)">VIP</button><button class="filter" onclick="filterAchievements('sonic',this)">SONIC</button><button class="filter" onclick="filterAchievements('don',this)">DON</button></div>
+<div class="achievement-list" id="achievementList"></div></section>
+<div class="disclaimer" id="about"><strong>تنويه الأرشيف:</strong> BLACKVAULT مشروع تعريفي/خيالي. الأسماء والرتب والإنجازات الواردة هنا مكتوبة لأغراض التصميم والسرد، ولا تمثل ادعاءات موثقة عن أشخاص أو اختراقات فعلية. جميع مفاهيم الأمن السيبراني مرتبطة بالتعلم والاختبار المصرح به.</div>
+</main>
+<footer><div class="wrap foot"><span><strong>BLACKVAULT_//</strong> &nbsp; DIGITAL OPERATIVES ARCHIVE</span><span>BUILT FOR THE CURIOUS · STAY ETHICAL</span><span class="mono">© 2026 / BV-001</span></div></footer>
+<div class="modal" id="profileModal" role="dialog" aria-modal="true" aria-labelledby="modalName" onclick="if(event.target===this)closeProfile()"><div class="modal-card"><div class="modal-top"><span class="kicker">CLASSIFIED PROFILE / DETAILS</span><button class="close" onclick="closeProfile()" aria-label="إغلاق">✕</button></div><h3 id="modalName"></h3><span class="role" id="modalRole"></span><p id="modalBio" style="color:#9eafb9;font-size:13px;line-height:2"></p><div class="kicker">SPECIALIZATIONS</div><div class="tags" id="modalTags"></div><div class="kicker" style="margin-top:22px">MISSION RECORDS</div><ul id="modalAchievements"></ul></div></div>
+<script>
+const profiles={
+vip:{name:'VIP',role:'SECURITY ARCHITECT / LEVEL 09',bio:'يركز VIP على بناء عقلية دفاعية متقدمة: فهم التهديدات، تقوية الأنظمة، وتحويل نتائج التحليل إلى خطط حماية قابلة للقياس.',tags:['Threat Intelligence','Blue Team','OSINT','Security Design'],ach:['صمم إطاراً افتراضياً لتقييم المخاطر وربطها بأولويات المعالجة.','أنشأ مختبر محاكاة لتحليل سجلات الدخول والتنبيه عن الأنماط غير المعتادة.','طوّر لوحة متابعة لمؤشرات الأمان وقياس زمن الاستجابة للحوادث.','وثّق منهجية مراجعة إعدادات الخوادم وتقليل سطح الهجوم.']},
+sonic:{name:'SONIC',role:'NETWORK SPECIALIST / LEVEL 08',bio:'SONIC هو محلل الشبكات في الفريق؛ يتعامل مع تدفق البيانات، مراقبة الأداء، وتفسير الإشارات التقنية داخل مختبرات معزولة.',tags:['Network Analysis','Packet Lab','Automation','Monitoring'],ach:['بنى مختبراً افتراضياً لرصد حركة الشبكة وتحليل البروتوكولات.','أنشأ أداة تعليمية لتصنيف سجلات الشبكة واكتشاف الشذوذ.','حسّن سيناريوهات الاستجابة لانقطاع الخدمات في بيئة تجريبية.','أعدّ خريطة أصول رقمية توضح الخدمات والاعتماديات بين الأنظمة.']},
+don:{name:'DON',role:'RED TEAM STRATEGIST / LEVEL 10',bio:'DON ينسق اختبارات الأمن الهجومية المصرح بها، ويحوّل نتائج المحاكاة إلى توصيات واضحة تساعد الفرق على سد الثغرات.',tags:['Red Team','Application Security','Purple Team','Risk Review'],ach:['قاد تمريناً افتراضياً لمحاكاة تهديدات تطبيق ويب ضمن نطاق مختبر مغلق.','اكتشف أخطاء إعدادات شائعة في تطبيق تدريبي ووثق طرق إصلاحها.','نسّق تمرين Purple Team لقياس جودة الكشف والاستجابة.','أعد تقريراً تنفيذياً يربط شدة المخاطر بخطة معالجة مرتبة.']}
+};
+const achievements=[
+{who:'vip',icon:'⌘',title:'درع البنية الرقمية',desc:'تصميم نموذج دفاع متعدد الطبقات لتقليل المخاطر ورفع جاهزية الأنظمة.',code:'BV-VIP-001'},
+{who:'vip',icon:'◎',title:'رادار التهديدات',desc:'لوحة تحليل افتراضية تربط مؤشرات التهديد بسجلات الأحداث والتنبيهات.',code:'BV-VIP-002'},
+{who:'vip',icon:'▤',title:'هندسة الثقة',desc:'إعداد قائمة تحقق لمراجعة الصلاحيات وإعدادات الخدمات الحساسة.',code:'BV-VIP-003'},
+{who:'vip',icon:'◈',title:'عين المحلل',desc:'تحويل بيانات مفتوحة المصدر إلى ملخص مخاطر قابل للمراجعة.',code:'BV-VIP-004'},
+{who:'sonic',icon:'⌁',title:'نبض الشبكة',desc:'مختبر محاكاة لتحليل الحزم وفهم سلوك البروتوكولات.',code:'BV-SON-001'},
+{who:'sonic',icon:'⌘',title:'مراقب التدفق',desc:'أتمتة فرز سجلات الشبكة واستخراج مؤشرات الأداء غير الطبيعية.',code:'BV-SON-002'},
+{who:'sonic',icon:'⟲',title:'استمرارية الخدمة',desc:'سيناريوهات اختبار للتعافي من الأعطال وقياس مرونة الخدمات.',code:'BV-SON-003'},
+{who:'sonic',icon:'⌖',title:'خريطة الاتصالات',desc:'توثيق العلاقات بين الأصول والخدمات داخل بيئة تجريبية.',code:'BV-SON-004'},
+{who:'don',icon:'⚑',title:'عملية المرآة',desc:'تمرين Red Team افتراضي لاختبار ضوابط تطبيق تدريبي بموافقة مالكه.',code:'BV-DON-001'},
+{who:'don',icon:'⛨',title:'كاسر المخاطر',desc:'مراجعة أمنية لإعدادات تطبيق وتقديم أولويات إصلاح واضحة.',code:'BV-DON-002'},
+{who:'don',icon:'⇄',title:'التنسيق البنفسجي',desc:'ربط محاكاة الفريق الهجومي بقواعد الكشف والاستجابة الدفاعية.',code:'BV-DON-003'},
+{who:'don',icon:'✦',title:'التقرير الأسود',desc:'إعداد تقرير تنفيذي يلخص المخاطر والأثر وخطة المعالجة.',code:'BV-DON-004'}
+];
+function renderAchievements(filter='all'){
+const list=document.getElementById('achievementList');list.innerHTML='';
+achievements.filter(a=>filter==='all'||a.who===filter).forEach(a=>{
+const card=document.createElement('article');card.className='achievement';
+const icon=document.createElement('div');icon.className='ach-icon';icon.textContent=a.icon;
+const body=document.createElement('div');const h=document.createElement('h4');h.textContent=a.title;
+const p=document.createElement('p');p.textContent=a.desc;const small=document.createElement('small');small.textContent=a.code+' / '+a.who.toUpperCase();
+body.append(h,p,small);card.append(icon,body);list.append(card);
+});
+}
+function filterAchievements(who,button){document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');renderAchievements(who)}
+function openProfile(id){
+const p=profiles[id];if(!p)return;
+document.getElementById('modalName').textContent=p.name;
+document.getElementById('modalRole').textContent=p.role;
+document.getElementById('modalBio').textContent=p.bio;
+const tags=document.getElementById('modalTags');tags.innerHTML='';p.tags.forEach(t=>{const s=document.createElement('span');s.className='tag';s.textContent=t;tags.append(s)});
+const ul=document.getElementById('modalAchievements');ul.innerHTML='';p.ach.forEach(a=>{const li=document.createElement('li');li.textContent=a;ul.append(li)});
+document.getElementById('profileModal').classList.add('open');document.body.style.overflow='hidden';
+}
+function closeProfile(){document.getElementById('profileModal').classList.remove('open');document.body.style.overflow=''}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProfile()});
+renderAchievements();
+</script>
+</body></html>
